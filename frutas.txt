@@ -1,0 +1,5 @@
+fresa
+mango
+manzana
+pera
+piña 
